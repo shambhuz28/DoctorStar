@@ -1,0 +1,8 @@
+dist/
+node_modules/
+frontend/dist
+frontend/.gitignore
+
+Server/.env
+Server/node_modules
+Server/.gitignore
